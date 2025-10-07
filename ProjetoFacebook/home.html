@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook</title>
+<link rel="stylesheet" href="menu.css">
+<link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" type="image/png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="left">
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Logo">
+        </div>
+        <div class="search_bar">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Pesquisar no Facebook">
+        </div>
+    </div>
+    <div class="center">
+        <i class="fas fa-home"></i>
+        <i class="fas fa-tv"></i>
+        <i class="fas fa-users"></i>
+        <i class="fas fa-gamepad"></i>
+        <i class="fas fa-bell"></i>
+    </div>
+    <div class="right">
+        <i class="fas fa-plus"></i>
+        <i class="fas fa-comment-alt"></i>
+        <i class="fas fa-bell"></i>
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="User">
+        <button id="logout-btn" style="margin-left:10px; padding:5px 10px; border:none; border-radius:6px; background:#b00020; color:#fff; cursor:pointer;">Sair</button>
+    </div>
+</nav>
+
+<!-- MAIN -->
+<div class="main">
+    <!-- LEFT SIDEBAR -->
+    <div class="left">
+        <div class="img">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Profile">
+            <h2>Meu Perfil</h2>
+        </div>
+        <hr>
+    </div>
+
+    <!-- CENTER -->
+    <div class="center">
+        <div class="top_box">
+            <div class="my_story_card">
+                <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="Minha Story">
+                <div class="story_upload">
+                    <img src="https://cdn-icons-png.flaticon.com/512/709/709699.png" alt="Adicionar">
+                    <div class="story_tag">Criar Story</div>
+                </div>
+            </div>
+            <div class="story_card">
+                <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Story">
+                <div class="story_profile">
+                    <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="">
+                    <div class="cricle"></div>
+                </div>
+                <div class="story_name">
+                    <p class="name">Amigo 1</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="my_post">
+            <div class="post_top">
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Profile">
+                <input id="postInput" type="text" placeholder="No que você está pensando, Fernando?">
+            </div>
+            <hr>
+            <div class="post_bottom">
+                <div class="post_icon" id="addPostBtn"><i class="fas fa-images green"></i>Publicar</div>
+            </div>
+        </div>
+
+        <div id="feed">
+            <div class="friends_post">
+                <div class="friend_post_top">
+                    <div class="img_and_name">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="">
+                        <div class="friends_name">
+                            <p class="friends_name">Amiga 2</p>
+                            <p class="time">2h <i class="fas fa-globe-americas"></i></p>
+                        </div>
+                    </div>
+                    <div class="menu">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                </div>
+                <img src="https://picsum.photos/600/400" alt="Post">
+                <div class="info">
+                    <div class="emoji_img">
+                        <img src="https://cdn-icons-png.flaticon.com/512/742/742751.png" alt="">
+                        <p>120</p>
+                    </div>
+                    <div class="comment">
+                        <p>30 comentários</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="like">
+                    <div class="like_icon"><i class="fas fa-thumbs-up"></i>Curtir</div>
+                    <div class="like_icon"><i class="fas fa-comment"></i>Comentar</div>
+                    <div class="like_icon"><i class="fas fa-share"></i>Compartilhar</div>
+                </div>
+                <div class="comment_warpper">
+                    <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="">
+                    <div class="circle"></div>
+                    <div class="comment_search">
+                        <input type="text" placeholder="Escreva um comentário...">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="right">
+        <div class="first_warpper">
+            <div class="page">
+                <h2>Páginas</h2>
+                <div class="menu"><i class="fas fa-ellipsis-h"></i></div>
+            </div>
+            <div class="page_img">
+                <img src="https://picsum.photos/40/40" alt="">
+                <img src="https://picsum.photos/41/41" alt="">
+            </div>
+            <div class="page_icon">
+                <i class="fas fa-plus"></i>
+                <i class="fas fa-cog"></i>
+            </div>
+        </div>
+        <hr>
+        <div class="second_warpper">
+            <h2>Amigos</h2>
+            <div class="img_and_tag">
+                <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="">
+                <p><span>Amigo 3</span> está online</p>
+            </div>
+        </div>
+        <hr>
+        <div class="third_warpper">
+            <div class="contact_tag">
+                <h2>Contatos</h2>
+                <div class="contact_icon">
+                    <i class="fas fa-video"></i>
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-ellipsis-h"></i>
+                </div>
+            </div>
+            <div class="contact">
+                <img src="https://randomuser.me/api/portraits/men/35.jpg" alt="">
+                <img src="https://randomuser.me/api/portraits/women/25.jpg" alt="">
+                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Firebase -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+const firebaseConfig = {
+    apiKey: "AIzaSyDZoa5R2l6i5uV69AHfpc518Brq29xcr70",
+    authDomain: "facebook-7c5f3.firebaseapp.com",
+    projectId: "facebook-7c5f3",
+    storageBucket: "facebook-7c5f3.appspot.com",
+    messagingSenderId: "1005627005631",
+    appId: "1:1005627005631:web:e867e6ecdaca767791840a"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const logoutBtn = document.getElementById("logout-btn");
+
+logoutBtn.addEventListener("click", async () => {
+    await signOut(auth);
+    window.location.href = "index.html";
+});
+
+// Redireciona caso usuário não esteja logado
+onAuthStateChanged(auth, user => {
+    if (!user) window.location.href = "index.html";
+});
+</script>
+
+<!-- JS PRINCIPAL -->
+<script src="menu.js"></script>
+
+</body>
+</html>

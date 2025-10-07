@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook – Entre ou Cadastre-se</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" type="image/png" />
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>facebook</h1>
+      <p>O Facebook ajuda você a se conectar e compartilhar com as pessoas que fazem parte da sua vida.</p>
+    </div>
+
+    <div class="right">
+      <div class="login-box">
+        <form id="login-form">
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="password" id="password" placeholder="Senha" required minlength="6" />
+          <button type="submit" id="login-btn" class="login-btn">Entrar</button>
+        </form>
+
+        <div class="helper">
+          <a href="reset.html" id="forgot-password">Esqueceu a senha?</a>
+        </div>
+
+        <hr />
+
+        <button id="signup-btn" class="create-btn">Criar nova conta</button>
+
+        <div id="message" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
